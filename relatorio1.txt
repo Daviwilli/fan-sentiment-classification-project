@@ -1,0 +1,28 @@
+
+============================================================
+FINALIZADO
+============================================================
+Mensagens analisadas: 3808
+
+Mensagens por time:
+
+time
+Nenhum         3370
+Vasco           118
+Corinthians      88
+São Paulo        87
+Flamengo         83
+Palmeiras        24
+Santos           20
+Múltiplos        18
+Name: count, dtype: int64
+
+Mensagens ofensivas:
+
+ofensivo
+False    3787
+True       21
+Name: count, dtype: int64
+
+Arquivo salvo:
+chat_classificado.csv

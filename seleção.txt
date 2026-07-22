@@ -1,0 +1,20 @@
+FINALIZADO
+============================================================
+Mensagens analisadas: 31706
+
+Mensagens por time:
+
+time
+Nenhum    28046
+Brasil     3660
+Name: count, dtype: int64
+
+Mensagens ofensivas:
+
+ofensivo
+False    31365
+True       341
+Name: count, dtype: int64
+
+Arquivo salvo:
+chat_classificado.csv
